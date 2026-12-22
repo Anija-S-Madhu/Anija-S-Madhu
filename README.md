@@ -1,42 +1,24 @@
-<!-- ANija S Madhu | Blueprint CAD GitHub Profile -->
+<p>
+  <a href="https://github.com/Anija-S-Madhu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=Anija-S-Madhu&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F259128194%3Fv%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=Anija-S-Madhu&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F259128194%3Fv%3D4&amp;mode=light" alt="Anija S Madhu" width="100%"></picture></a>
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Anija-S-Madhu&amp;label=PROFILE+VIEWS&amp;color=blue&amp;style=for-the-badge" alt="Profile views">
+  <img src="https://img.shields.io/github/followers/Anija-S-Madhu?label=FOLLOWERS&amp;style=for-the-badge&amp;logo=github" alt="Followers">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAnija-S-Madhu&amp;query=%24.following&amp;label=FOLLOWING&amp;style=for-the-badge&amp;logo=github" alt="Following">
+  <img src="https://img.shields.io/github/stars/Anija-S-Madhu?label=TOTAL%20STARS&amp;style=for-the-badge&amp;logo=github" alt="Total stars">
+</p>
 
-<a href="https://github.com/Anija-S-Madhu">
-  <img src="https://github.com/Anija-S-Madhu.png" width="150" height="150" style="border-radius:50%;" alt="Anija S Madhu"/>
-</a>
+## About Me
 
-# ANija S MADHU
+**CSE (Data Science) Student | Developer | AI & Data Science Enthusiast**
 
-### CSE (Data Science) Student | Developer | AI & Data Science Enthusiast
+-  B.Tech Computer Science and Engineering (Data Science)
+-  Interested in Data Science, AI/ML, and Software Development
+-  Continuously learning and building practical projects
+-  Kerala, India
 
-<a href="https://github.com/Anija-S-Madhu">
-  <img src="https://img.shields.io/badge/GitHub-Anija--S--Madhu-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://www.linkedin.com/in/anija-s-madhu-888a92333/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="https://www.instagram.com/aniii.jaaa/">
-  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-<a href="https://www.facebook.com/share/1D63ZHf291/">
-  <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-</a>
-
-</div>
-
----
-
-## ABOUT ME
-
-- 🎓 B.Tech Computer Science and Engineering (Data Science)
-- 💻 Interested in Data Science, AI/ML, and Software Development
-- 🌱 Continuously learning and building practical projects
-- 📍 Kerala, India
-
----
-
-## TECHNICAL SKILLS
+## Technical Skills
 
 **Programming Languages**
 
@@ -51,7 +33,7 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
 **Web Development & Databases**
 
@@ -69,66 +51,55 @@
 ![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 
----
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=Anija-S-Madhu&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=Anija-S-Madhu&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-## FEATURED PROJECTS
+<p>
+  <a href="https://github.com/Anija-S-Madhu/SEPHORA-PROJECT-YOUR-NEXT-MOISTURISER"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=Anija-S-Madhu&amp;skin=blueprint-cad&amp;i=0&amp;r=SEPHORA-PROJECT-YOUR-NEXT-MOISTURISER&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=Anija-S-Madhu&amp;skin=blueprint-cad&amp;i=0&amp;r=SEPHORA-PROJECT-YOUR-NEXT-MOISTURISER&amp;mode=light" alt="SEPHORA-PROJECT-YOUR-NEXT-MOISTURISER" width="49%"></picture></a>&nbsp;<a href="https://github.com/Anija-S-Madhu/SYRI-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=Anija-S-Madhu&amp;skin=blueprint-cad&amp;i=1&amp;r=SYRI-AI&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=Anija-S-Madhu&amp;skin=blueprint-cad&amp;i=1&amp;r=SYRI-AI&amp;mode=light" alt="SYRI-AI" width="49%"></picture></a>
+</p>
 
-### 1. SEPHORA – Predict Your Next Moisturiser
+<p>
+  <a href="https://github.com/Anija-S-Madhu/Cybersecurity-Log-Analysis-Using-Hadoop"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=Anija-S-Madhu&amp;skin=blueprint-cad&amp;i=2&amp;r=Cybersecurity-Log-Analysis-Using-Hadoop&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=Anija-S-Madhu&amp;skin=blueprint-cad&amp;i=2&amp;r=Cybersecurity-Log-Analysis-Using-Hadoop&amp;mode=light" alt="Cybersecurity-Log-Analysis-Using-Hadoop" width="49%"></picture></a>
+</p>
 
-**Care That Feels Like You.**
+**SEPHORA – Predict Your Next Moisturiser**: *Care That Feels Like You.* A skincare recommendation project focused on helping users discover suitable moisturisers through data analysis and recommendation techniques.
 
-A skincare recommendation project focused on helping users discover suitable moisturisers through data analysis and recommendation techniques.
+**Shpres: Hands of God**: A cloud-based outreach support application designed to help teams identify people in need, coordinate shelter information, and support field operations. **AWS Services:** Lambda · API Gateway · DynamoDB · S3 · [Find project](https://github.com/Anija-S-Madhu?tab=repositories)
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/Anija-S-Madhu/SEPHORA-PROJECT-YOUR-NEXT-MOISTURISER)
+**SYRI AI – Your Money. Your Intelligence.** A personal finance application designed to support money management through an interactive web platform.
 
-### 2. Shpres: Hands of God
+**Cybersecurity Log Analysis Using Hadoop**: A big-data cybersecurity project using Hadoop and machine learning techniques to analyse network traffic and identify suspicious patterns.
 
-A cloud-based outreach support application designed to help teams identify people in need, coordinate shelter information, and support field operations.
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=Anija-S-Madhu&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=Anija-S-Madhu&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
-**AWS Services:** Lambda · API Gateway · DynamoDB · S3
-
-[![GitHub Profile](https://img.shields.io/badge/Find_Project-181717?style=for-the-badge&logo=github)](https://github.com/Anija-S-Madhu?tab=repositories)
-
-### 3. SYRI AI – Your Money. Your Intelligence.
-
-A personal finance application designed to support money management through an interactive web platform.
-
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/Anija-S-Madhu/SYRI-AI)
-
-### 4. Cybersecurity Log Analysis Using Hadoop
-
-A big-data cybersecurity project using Hadoop and machine learning techniques to analyse network traffic and identify suspicious patterns.
-
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/Anija-S-Madhu/Cybersecurity-Log-Analysis-Using-Hadoop)
-
----
-
-## GITHUB STATISTICS
+<p>
+  <a href="https://github.com/Anija-S-Madhu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=Anija-S-Madhu&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=Anija-S-Madhu&amp;skin=blueprint-cad&amp;mode=light" alt="Contribution activity" width="100%"></picture></a>
+</p>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Anija-S-Madhu&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anija-S-Madhu&layout=compact&theme=transparent&hide_border=true" width="48%" />
-
-<img src="https://streak-stats.demolab.com?user=Anija-S-Madhu&theme=transparent&hide_border=true" width="75%" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Anija-S-Madhu&theme=github_dark" width="95%" />
+<img src="https://github-readme-stats.vercel.app/api?username=Anija-S-Madhu&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub stats" width="48%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anija-S-Madhu&layout=compact&theme=transparent&hide_border=true" alt="Top languages" width="48%">
+<img src="https://streak-stats.demolab.com?user=Anija-S-Madhu&theme=transparent&hide_border=true" alt="Streak" width="75%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Anija-S-Madhu&theme=github_dark" alt="Profile summary" width="95%">
 
 </div>
 
----
+## Connect With Me
 
-## GITHUB BADGES
+<p>
+  <a href="https://github.com/Anija-S-Madhu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=Anija-S-Madhu&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=Anija-S-Madhu&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@Anija-S-Madhu" height="32"></picture></a>
+  <a href="https://github.com/Anija-S-Madhu?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=Anija-S-Madhu&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=Anija-S-Madhu&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Anija-S-Madhu&label=PROFILE+VIEWS&color=blue&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/Anija-S-Madhu?label=FOLLOWERS&style=for-the-badge&logo=github" />
-<img src="https://img.shields.io/github/stars/Anija-S-Madhu?label=TOTAL%20STARS&style=for-the-badge&logo=github" />
-
-</div>
-
----
+<p>
+  <a href="https://www.linkedin.com/in/anija-s-madhu-888a92333/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/aniii.jaaa/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.facebook.com/share/1D63ZHf291/"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+</p>
 
 <div align="center">
 
